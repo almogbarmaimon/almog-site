@@ -1,0 +1,8 @@
+legal-review-contract and legal-compliance-check are adapted from the "legal" plugin in
+https://github.com/anthropics/knowledge-work-plugins (Copyright Anthropic, PBC; Apache License 2.0, see legal-LICENSE).
+
+Changes made in this repository (2026-10-23):
+- Renamed the skills (review-contract -> legal-review-contract, compliance-check -> legal-compliance-check).
+- Added a Hebrew section at the top adapting the skills to an Israeli sole-proprietor coaching business.
+- Pointed the playbook to docs/legal/legal-playbook.md instead of legal.local.md.
+- Removed the CLM routing step, the CCPA/CPRA section, the other-regulations table and the CONNECTORS.md pointer.
